@@ -19,4 +19,4 @@ adminSchema.pre("save", async function (next) {
   next();
 });
 
-module.exports = mongoose.model("Admin", adminSchema);
+export const Admin = mongoose.model("Admin", adminSchema);

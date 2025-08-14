@@ -3,10 +3,12 @@ import { login, logout, signup } from '../controllers/auth.controller.js';
 
 const router = express.Router();
 
-router.get("/signup",signup);
+router.post("/signup/customer",signup);
+router.post("/signup/technician",signup);
+router.post("/signup/admin",signup);
 
-router.get("/login", login);
+router.post("/login", login);
 
-router.get("/logout", logout);
+router.post("/logout", logout);
 
 export default router;
