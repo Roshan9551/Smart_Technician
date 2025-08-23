@@ -1,5 +1,5 @@
-const mongoose = require("mongoose");
-const bcrypt = require("bcryptjs");
+import mongoose from "mongoose";
+import bcrypt from "bcryptjs";
 
 const customerSchema = new mongoose.Schema(
   {
@@ -20,4 +20,4 @@ customerSchema.pre("save", async function (next) {
   next();
 });
 
-module.exports = mongoose.model("Customer", customerSchema);
+export const Customer = mongoose.model("Customer", customerSchema);

@@ -1,0 +1,28 @@
+// for technician signup test
+    {
+        "name": "John Tech",
+        "email": "john@tech.com", 
+        "password": "TechPass123!",
+        "phone": "+1234567890",
+        "skills": ["plumbing", "electrical"]
+        }
+
+
+
+// for customer signup
+{
+    "userType": "customer",
+    "name": "Jane Customer",
+    "email": "jane@customer.com",
+    "password": "Password123!",
+    "phone": "+1987654321"
+}
+
+
+// for admin signup
+{
+    "userType": "admin",
+    "email": "admin@company.com",
+    "password": "AdminPass123!",
+    "role": "manager"
+}
